@@ -52,4 +52,24 @@ footer{border-top:1px solid var(--line);padding-block:22px 36px;font-size:14px;c
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
 footer nav{display:flex;gap:18px;flex-wrap:wrap}
 footer a{color:var(--muted)}
+/* トップ: 小見出し・ダウンロードのボタン・学び方のカード・コースの一覧 */
+a.badge{text-decoration:none}
+.hero .lead p.sub{font-family:var(--f-display);font-weight:700;color:var(--ink);font-size:clamp(18px,2.4vw,21px)}
+.dl{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;min-height:48px;padding:10px 26px;border-radius:999px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none}
+.dl:hover{filter:brightness(1.08)}
+@media (prefers-color-scheme: dark){.dl{color:#11171D}}
+.block{display:flex;flex-direction:column;gap:16px;padding-block:28px}
+.cards{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:720px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cards .card{padding:20px}
+.cards .card p{color:var(--muted)}
+.courses{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.courses li{display:flex;flex-direction:column;gap:2px;padding:12px 2px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.courses b{font-weight:700}
+.courses span{color:var(--muted);font-size:14px}
+.block .meta{color:var(--muted);font-size:14px}
+.block.end{align-items:center;text-align:center;gap:14px}
+.block.end img{width:140px;height:auto}
+.block.end .dl{align-self:center}
+footer .tm{flex-basis:100%;margin:0;font-size:12px;line-height:1.7}
 @media (prefers-reduced-motion:no-preference){.hero img{animation:rise .7s ease-out both}@keyframes rise{from{transform:translateY(8px);opacity:.6}to{transform:none;opacity:1}}}
